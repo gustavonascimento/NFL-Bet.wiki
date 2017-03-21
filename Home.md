@@ -4,9 +4,10 @@
 A NFL-Bet é a proposta de uma aplicação web com o propósito de realizar apostas na liga nacional de futebol americano(NFL).
 
 ### Membros
-| Anderson        |           |
+| Aluno           | Matrícula |
 |-----------------|-----------|
-| Gabriel Araujo  | 110061250 |
-| Gustavo Moreira |           |
+| Anderson        |           |
+| Gabriel Araujo  |           |
+| Gustavo Moreira | 110061250 |
 | Marcos Dourado  |           |
 | Thiago Lima     |           |
