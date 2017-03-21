@@ -1,2 +1,12 @@
-# NFL-Bet
+# Paradigmas de Programação - Universidade - 1/2017
+
+## NFL-Bet
 A NFL-Bet é a proposta de uma aplicação web com o propósito de realizar apostas na liga nacional de futebol americano(NFL).
+
+### Membros
+| Anderson        |           |
+|-----------------|-----------|
+| Gabriel Araujo  | 110061250 |
+| Gustavo Moreira |           |
+| Marcos Dourado  |           |
+| Thiago Lima     |           |
