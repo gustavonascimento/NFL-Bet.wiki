@@ -10,4 +10,4 @@ A NFL-Bet é a proposta de uma aplicação web com o propósito de realizar apos
 | Gabriel Araújo  | 120118220 |
 | Gustavo Moreira | 110061250 |
 | Marcos Dourado  | 110150520 |
-| Thiago Lima     |           |
+| Thiago Lima     | 120136759 |
