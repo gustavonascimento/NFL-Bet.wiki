@@ -9,5 +9,5 @@ A NFL-Bet é a proposta de uma aplicação web com o propósito de realizar apos
 | Anderson        |           |
 | Gabriel Araujo  |           |
 | Gustavo Moreira | 110061250 |
-| Marcos Dourado  |           |
+| Marcos Dourado  | 110150520 |
 | Thiago Lima     |           |
