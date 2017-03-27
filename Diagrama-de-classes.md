@@ -8,7 +8,7 @@
 
 ## 1.Diagrama de classes
 ### Versão 1.2
-[![Class Diagram1.6.jpg](https://s7.postimg.org/wu6yj1jh7/Class_Diagram1.6.jpg)](https://postimg.org/image/whfkcv17b/)
+[![Class Diagram 1.7.jpg](https://s15.postimg.org/5ilzy0d3v/Class_Diagram_1.7.jpg)](https://postimg.org/image/ia064imvr/)
 
 ### Versão 1.1
 [![Class Diagram1.5.jpg](https://s24.postimg.org/odbjeunp1/Class_Diagram1.5.jpg)](https://postimg.org/image/s9ovau8oh/)
